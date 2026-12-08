@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#040406">
+  <meta name="description" content="Official Terms &amp; Conditions (Terms of Service) for ChillHub: Music &amp; Vibes (com.chillhub.musicplayer), an Android music player developed by Saavej Choudhary (DNS Creations).">
+  <title>Terms &amp; Conditions — ChillHub: Music &amp; Vibes</title>
+  <style>
+    :root {
+      --bg-glossy: #040406;
+      --bg-obsidian: #0C0C10;
+      --surface-glass: rgba(20, 20, 26, 0.72);
+      --surface-glass-strong: rgba(25, 25, 34, 0.86);
+      --surface-crimson-tint: rgba(79, 6, 19, 0.34);
+      --crimson-primary: #EF4444;
+      --crimson-glow: #E5192C;
+      --crimson-deep: #D90429;
+      --crimson-blood: #9B0018;
+      --border-glass: rgba(255, 255, 255, 0.11);
+      --border-crimson: rgba(239, 68, 68, 0.34);
+      --text-primary: #F6F6F8;
+      --text-secondary: #B3B3BE;
+      --text-muted: #8A8A98;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow-card: 0 18px 46px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      --shadow-crimson: 0 10px 30px rgba(217, 4, 41, 0.24);
+      --max-width: 1060px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-glossy);
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.68;
+      color: var(--text-primary);
+      background-color: var(--bg-glossy);
+      background-image:
+        radial-gradient(ellipse 75% 42% at 15% -6%, rgba(217, 4, 41, 0.20), transparent 65%),
+        radial-gradient(ellipse 65% 38% at 88% 8%, rgba(155, 0, 24, 0.18), transparent 60%),
+        radial-gradient(ellipse 70% 45% at 50% 100%, rgba(122, 4, 24, 0.14), transparent 70%);
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: #FF6B6B;
+      text-decoration: none;
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+
+    a:hover, a:focus-visible {
+      color: #FF9494;
+      text-decoration: underline;
+      outline: none;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 0.86em;
+      color: #FCA5A5;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.24);
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 28px 18px 88px;
+    }
+
+    /* Glass Hero Header */
+    .hero {
+      position: relative;
+      background: linear-gradient(145deg, rgba(25, 25, 34, 0.88), rgba(12, 12, 16, 0.92));
+      border: 1px solid var(--border-crimson);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-card), var(--shadow-crimson);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      overflow: hidden;
+      margin-bottom: 24px;
+      animation: fadeSlideUp 0.5s ease-out both;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 92% 14%, rgba(239, 68, 68, 0.18), transparent 46%);
+      pointer-events: none;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(239, 68, 68, 0.38);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #FFE4E6;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--crimson-primary);
+      box-shadow: 0 0 10px rgba(239, 68, 68, 0.75);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .meta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-glass);
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+    }
+
+    .nav-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(217, 4, 41, 0.24), rgba(155, 0, 24, 0.36));
+      border: 1px solid rgba(239, 68, 68, 0.44);
+      color: #FFE4E6;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-link-btn:hover,
+    .nav-link-btn:focus-visible {
+      background: linear-gradient(135deg, rgba(217, 4, 41, 0.38), rgba(155, 0, 24, 0.52));
+      border-color: rgba(239, 68, 68, 0.72);
+      color: #FFFFFF;
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 3.6vw, 2.65rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 22px;
+      font-size: 1.03rem;
+      color: var(--text-secondary);
+      max-width: 78ch;
+      position: relative;
+      z-index: 1;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .meta-card {
+      background: rgba(12, 12, 16, 0.72);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .meta-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    /* Quick Highlights Strip */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-tile {
+      background: var(--surface-glass);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .highlight-tile strong {
+      display: block;
+      font-size: 0.94rem;
+      color: #FCA5A5;
+      margin-bottom: 4px;
+    }
+
+    .highlight-tile span {
+      display: block;
+      font-size: 0.89rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Sticky / Accessible Table of Contents */
+    .toc-panel {
+      background: var(--surface-glass-strong);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 26px;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .toc-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .toc-title {
+      margin: 0;
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--text-primary);
+    }
+
+    .toc-toggle {
+      display: none;
+      background: rgba(239, 68, 68, 0.14);
+      color: #FFE4E6;
+      border: 1px solid var(--border-crimson);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .toc-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toc-list a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--text-secondary);
+      font-size: 0.87rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .toc-list a:hover,
+    .toc-list a:focus-visible,
+    .toc-list a.active {
+      background: rgba(239, 68, 68, 0.14);
+      border-color: var(--border-crimson);
+      color: var(--text-primary);
+      transform: translateY(-1px);
+      text-decoration: none;
+    }
+
+    .toc-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: rgba(239, 68, 68, 0.18);
+      color: #FCA5A5;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    /* Section Cards */
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .policy-section {
+      background: var(--surface-glass);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-card);
+      scroll-margin-top: 20px;
+      transition: border-color 0.25s ease;
+    }
+
+    .policy-section:hover {
+      border-color: rgba(239, 68, 68, 0.26);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .section-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.28), rgba(155, 0, 24, 0.38));
+      border: 1px solid var(--border-crimson);
+      color: #FFE4E6;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .policy-section h2 {
+      margin: 0;
+      font-size: clamp(1.18rem, 2.2vw, 1.42rem);
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    .policy-section h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      color: #FECACA;
+    }
+
+    .policy-section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    .policy-section li {
+      margin-bottom: 8px;
+    }
+
+    .policy-section li strong {
+      color: var(--text-primary);
+    }
+
+    .callout {
+      margin: 14px 0;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-crimson-tint);
+      border: 1px solid var(--border-crimson);
+      color: #FEE2E2;
+      font-size: 0.94rem;
+    }
+
+    .callout strong {
+      color: #FFFFFF;
+    }
+
+    /* Responsive Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-glass);
+      background: rgba(8, 8, 12, 0.72);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    th {
+      background: rgba(239, 68, 68, 0.12);
+      color: #FFE4E6;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .tag-live {
+      background: rgba(239, 68, 68, 0.18);
+      border: 1px solid rgba(239, 68, 68, 0.44);
+      color: #FECACA;
+    }
+
+    .tag-future {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #E2E8F0;
+    }
+
+    /* Contact Card */
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .contact-item {
+      background: rgba(12, 12, 16, 0.78);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-item strong,
+    .contact-item a {
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 28px;
+      padding: 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 8px;
+    }
+
+    /* Floating Scroll-to-Top Button */
+    .scroll-top-btn {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 50;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-width: 48px;
+      min-height: 48px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-crimson);
+      background: linear-gradient(135deg, rgba(217, 4, 41, 0.92), rgba(155, 0, 24, 0.94));
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 4px 18px rgba(217, 4, 41, 0.35);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease, filter 0.2s ease;
+    }
+
+    .scroll-top-btn.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .scroll-top-btn:hover,
+    .scroll-top-btn:focus-visible {
+      filter: brightness(1.1);
+      outline: 2px solid #FCA5A5;
+      outline-offset: 2px;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 16px 12px 84px;
+      }
+
+      .hero {
+        padding: 22px 18px;
+        border-radius: 18px;
+      }
+
+      .policy-section {
+        padding: 20px 18px;
+        border-radius: 18px;
+      }
+
+      .toc-toggle {
+        display: inline-flex;
+      }
+
+      .toc-panel.collapsible .toc-list {
+        display: none;
+      }
+
+      .toc-panel.collapsible.open .toc-list {
+        display: grid;
+        margin-top: 12px;
+      }
+
+      .scroll-top-btn {
+        right: 14px;
+        bottom: 14px;
+        padding: 0 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="brand-pill">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>ChillHub Terms &amp; Conditions</span>
+        </div>
+        <div class="header-actions">
+          <div class="meta-badge">Effective Date: December 8, 2026</div>
+          <a class="nav-link-btn" href="https://savej9s.github.io/chillhub-privecy-policy/">
+            &larr; Privacy Policy
+          </a>
+        </div>
+      </div>
+      <h1>Terms &amp; Conditions for ChillHub</h1>
+      <p class="hero-subtitle">
+        These Terms &amp; Conditions (&ldquo;Terms of Service&rdquo; or &ldquo;Terms&rdquo;) govern your access to and use of the <strong>ChillHub</strong> (<strong>ChillHub: Music &amp; Vibes</strong>) Android music player application developed by <strong>Saavej Choudhary</strong> under <strong>DNS Creations</strong>.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-card">
+          <span class="meta-label">Application</span>
+          <span class="meta-value">ChillHub: Music &amp; Vibes (<code>com.chillhub.musicplayer</code>)</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">Saavej Choudhary</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Production / Brand</span>
+          <span class="meta-value">DNS Creations</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Legal &amp; Support Contact</span>
+          <span class="meta-value"><a href="mailto:savejch7464@gmail.com">savejch7464@gmail.com</a></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="highlights" aria-label="Key Terms Summary">
+      <div class="highlight-tile">
+        <strong>Personal Streaming Only</strong>
+        <span>ChillHub is provided strictly for personal, non-commercial music discovery, streaming, lyrics display, and local library management.</span>
+      </div>
+      <div class="highlight-tile">
+        <strong>Third-Party Music &amp; Rights</strong>
+        <span>Songs, audio streams, lyrics, artwork, and artist biographies belong to their respective copyright owners and third-party services.</span>
+      </div>
+      <div class="highlight-tile">
+        <strong>No Account Required</strong>
+        <span>Your display name, playlists, favorites, listening history, queue, and settings are stored locally on your Android device.</span>
+      </div>
+      <div class="highlight-tile">
+        <strong>Transparent Monetization Rules</strong>
+        <span>Currently free to use; if ads, in-app purchases, or subscriptions are introduced in future updates, all billing occurs transparently via Google Play.</span>
+      </div>
+    </section>
+
+    <nav class="toc-panel" id="tocPanel" aria-label="Terms and Conditions Sections">
+      <div class="toc-header">
+        <h2 class="toc-title">Table of Contents (19 Sections)</h2>
+        <button type="button" class="toc-toggle" id="tocToggle" aria-expanded="false" aria-controls="tocList">
+          Show Sections
+        </button>
+      </div>
+      <ol class="toc-list" id="tocList">
+        <li><a href="#section-1"><span class="toc-num">01</span><span>About ChillHub</span></a></li>
+        <li><a href="#section-2"><span class="toc-num">02</span><span>Acceptance of Terms</span></a></li>
+        <li><a href="#section-3"><span class="toc-num">03</span><span>Eligibility &amp; Responsible Use</span></a></li>
+        <li><a href="#section-4"><span class="toc-num">04</span><span>Application Features &amp; Availability</span></a></li>
+        <li><a href="#section-5"><span class="toc-num">05</span><span>JioSaavn &amp; Third-Party Services</span></a></li>
+        <li><a href="#section-6"><span class="toc-num">06</span><span>Copyright &amp; Intellectual Property</span></a></li>
+        <li><a href="#section-7"><span class="toc-num">07</span><span>User Responsibilities &amp; Acceptable Use</span></a></li>
+        <li><a href="#section-8"><span class="toc-num">08</span><span>Local Data &amp; No-Account Architecture</span></a></li>
+        <li><a href="#section-9"><span class="toc-num">09</span><span>Advertisements (Future Policy)</span></a></li>
+        <li><a href="#section-10"><span class="toc-num">10</span><span>In-App Purchases (Future Policy)</span></a></li>
+        <li><a href="#section-11"><span class="toc-num">11</span><span>Premium Subscriptions (Future Policy)</span></a></li>
+        <li><a href="#section-12"><span class="toc-num">12</span><span>Payments, Billing, Renewal &amp; Refunds</span></a></li>
+        <li><a href="#section-13"><span class="toc-num">13</span><span>Service Availability &amp; Disclaimers</span></a></li>
+        <li><a href="#section-14"><span class="toc-num">14</span><span>Limitation of Liability</span></a></li>
+        <li><a href="#section-15"><span class="toc-num">15</span><span>Updates &amp; Changes to Terms</span></a></li>
+        <li><a href="#section-16"><span class="toc-num">16</span><span>Suspension, Termination &amp; Discontinuation</span></a></li>
+        <li><a href="#section-17"><span class="toc-num">17</span><span>Privacy Policy Reference</span></a></li>
+        <li><a href="#section-18"><span class="toc-num">18</span><span>Applicable Law &amp; Dispute Resolution</span></a></li>
+        <li><a href="#section-19"><span class="toc-num">19</span><span>Contact Information</span></a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <!-- SECTION 1 -->
+      <section class="policy-section" id="section-1">
+        <div class="section-header">
+          <span class="section-index">01</span>
+          <h2>About ChillHub</h2>
+        </div>
+        <p>
+          <strong>ChillHub</strong> (listed on Google Play as <strong>ChillHub: Music &amp; Vibes</strong>, Android package identifier <code>com.chillhub.musicplayer</code>) is an Android music discovery and media player application developed and published by <strong>Saavej Choudhary</strong> operating under the brand and production entity <strong>DNS Creations</strong> (&ldquo;Developer,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;).
+        </p>
+        <p>
+          ChillHub provides a modern Android interface built with Kotlin, Jetpack Compose, and AndroidX Media3 ExoPlayer that enables users to discover songs, browse albums and artists, stream online audio, view synchronized and plain lyrics, read public artist biographies, create and manage local playlists and favorites, control playback from Android Home Screen widgets, and receive optional service announcements.
+        </p>
+        <div class="callout">
+          <strong>Important Nature of the Application:</strong> ChillHub acts as a client-side media player and discovery interface. DNS Creations does not operate a proprietary record label or host a centralized cloud music catalog; instead, ChillHub retrieves publicly accessible music catalog metadata, audio streams, lyrics, and artist summaries from external third-party APIs and services as described in Section 5.
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section class="policy-section" id="section-2">
+        <div class="section-header">
+          <span class="section-index">02</span>
+          <h2>Acceptance of Terms</h2>
+        </div>
+        <p>
+          By downloading, installing, accessing, configuring, or using the ChillHub Android application or any of its widgets, notifications, or associated features, you acknowledge that you have read, understood, and agreed to be bound by these Terms &amp; Conditions and our <a href="https://savej9s.github.io/chillhub-privecy-policy/">Privacy Policy</a>.
+        </p>
+        <p>
+          If you do not agree with any provision of these Terms, you must not install, access, or use ChillHub, and you should immediately cease use and uninstall the application from your Android device.
+        </p>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section class="policy-section" id="section-3">
+        <div class="section-header">
+          <span class="section-index">03</span>
+          <h2>Eligibility and Responsible Use</h2>
+        </div>
+        <p>
+          To use ChillHub, you must meet the following eligibility requirements:
+        </p>
+        <ul>
+          <li><strong>Minimum Age &amp; Legal Capacity:</strong> You must be at least 13 years of age (or the minimum age required by the laws of your country or jurisdiction to consent to digital services) and competent to enter into a binding agreement under applicable law, including the Indian Contract Act, 1872 where applicable.</li>
+          <li><strong>Minors and Parental Supervision:</strong> If you are under 18 years of age (or the age of legal majority in your jurisdiction), you may only use ChillHub with the involvement, supervision, and consent of a parent or legal guardian who agrees to be bound by these Terms on your behalf.</li>
+          <li><strong>Compliance with Google Play Terms:</strong> When downloading or updating ChillHub through the Google Play Store, your download and installation are also subject to the Google Play Terms of Service and applicable Google account rules.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section class="policy-section" id="section-4">
+        <div class="section-header">
+          <span class="section-index">04</span>
+          <h2>Application Features and Availability</h2>
+        </div>
+        <p>
+          ChillHub provides a rich set of music discovery, playback, personalization, and convenience features on compatible Android devices (Android 7.0 Nougat / API level 24 and higher). Below is a summary of currently implemented application capabilities and planned future frameworks:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Feature Area</th>
+                <th>Status</th>
+                <th>Description &amp; Technical Operation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Music Search, Charts &amp; Recommendations</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Search songs, albums, and artists; browse trending tracks, new releases, mood categories, and personalized recommendations based on local listening history.</td>
+              </tr>
+              <tr>
+                <td><strong>Adaptive Audio Streaming &amp; Media3 Player</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Foreground media playback powered by AndroidX Media3 ExoPlayer with lock-screen controls, shuffle, repeat modes, queue reordering, and network-adaptive streaming quality (<code>Automatic</code>, <code>High 320 kbps</code>, <code>Medium 160 kbps</code>, <code>Low 96 kbps</code>).</td>
+              </tr>
+              <tr>
+                <td><strong>Embedded YouTube IFrame Playback</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>When playing tracks sourced via the official embedded YouTube IFrame Player inside Android <code>WebView</code>, playback requires the player view to remain visible on screen in compliance with YouTube API policies.</td>
+              </tr>
+              <tr>
+                <td><strong>Synchronized &amp; Plain Lyrics</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Real-time time-synced LRC lyrics and plain lyrics fetched via LRCLIB and JioSaavn lyrics endpoints, displayed in the full-screen player and Live Lyrics Home Screen widget.</td>
+              </tr>
+              <tr>
+                <td><strong>Artist Biographies</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Public encyclopedia summaries and artist background information retrieved on demand from the English Wikipedia REST and MediaWiki APIs.</td>
+              </tr>
+              <tr>
+                <td><strong>Local Playlists, Favorites &amp; History</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Create custom playlists, save favorite tracks, view recently played tracks, and manage recent search history stored locally in an on-device AndroidX Room SQLite database (<code>chillhub_local.db</code>).</td>
+              </tr>
+              <tr>
+                <td><strong>Android Home Screen Widgets</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Three resizable Home Screen widgets (<code>ChillHub Mini Player</code>, <code>ChillHub Player</code>, and <code>ChillHub Live Lyrics Player</code>) synchronized with active playback and theme preferences.</td>
+              </tr>
+              <tr>
+                <td><strong>Voice Search, Sleep Timer &amp; Themes</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Optional voice query input using Android system <code>SpeechRecognizer</code> (requires runtime <code>RECORD_AUDIO</code> consent), countdown Sleep Timer, multi-language UI support, and Liquid Glass / Light / Dark themes.</td>
+              </tr>
+              <tr>
+                <td><strong>Push Notifications (OneSignal &amp; FCM)</strong></td>
+                <td><span class="tag tag-live">Active in v4.0</span></td>
+                <td>Optional app updates, feature announcements, and music alerts delivered via OneSignal Android SDK and Firebase Cloud Messaging (FCM), controlled by Android 13+ runtime permission and an in-app notification toggle.</td>
+              </tr>
+              <tr>
+                <td><strong>Ads, In-App Purchases &amp; Subscriptions</strong></td>
+                <td><span class="tag tag-future">Future Framework</span></td>
+                <td>Currently, ChillHub v4.0 does not display third-party ads or charge for features. Future updates may introduce advertisements, optional in-app purchases, or premium subscriptions as detailed in Sections 9–12.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          We continuously improve ChillHub and reserve the right to add, refine, reorganize, or retire individual features, UI layouts, themes, or experimental capabilities across application updates without liability.
+        </p>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section class="policy-section" id="section-5">
+        <div class="section-header">
+          <span class="section-index">05</span>
+          <h2>JioSaavn and Third-Party Services</h2>
+        </div>
+        <p>
+          ChillHub relies on external third-party APIs, content delivery networks, and platform services to retrieve music metadata, audio streams, lyrics, artist information, and push notifications. By using ChillHub, you acknowledge and agree to the following terms regarding third-party services:
+        </p>
+        <h3>5.1 JioSaavn-Compatible Music Catalog &amp; Streaming Endpoints</h3>
+        <ul>
+          <li>ChillHub queries JioSaavn-compatible catalog and streaming endpoints (including <code>https://jiosavan-coderaryan.vercel.app/</code> and <code>https://www.jiosaavn.com/api.php</code>) to fetch song metadata, album artwork, trending charts, recommendations, audio stream URLs, and fallback lyrics.</li>
+          <li><strong>Unofficial / Third-Party Endpoint Disclosure:</strong> ChillHub is an independent music player application developed by DNS Creations and is <strong>not</strong> affiliated with, endorsed by, sponsored by, or officially partnered with JioSaavn or Saavn Media Limited.</li>
+          <li><strong>User-Configurable Backend Endpoint:</strong> ChillHub allows users to configure or reset a custom JioSaavn-compatible API base URL in the application settings. If you enter or use a custom endpoint URL, you are solely responsible for ensuring that your use of that endpoint is lawful and authorized.</li>
+        </ul>
+        <h3>5.2 YouTube Data API v3 &amp; Embedded YouTube IFrame Player</h3>
+        <ul>
+          <li>Where configured, ChillHub uses the YouTube Data API v3 (<code>https://www.googleapis.com/youtube/v3/</code>) for track search and plays official YouTube streams using the embedded YouTube IFrame Player inside an Android <code>WebView</code>.</li>
+          <li>By searching or playing YouTube content through ChillHub, you agree to be bound by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+          <li>In accordance with YouTube API policy, background audio playback is disabled for YouTube IFrame streams; playback pauses automatically if you navigate away from the visible player view or turn off your screen.</li>
+        </ul>
+        <h3>5.3 LRCLIB Lyrics &amp; Wikipedia Artist Biographies</h3>
+        <ul>
+          <li><strong>LRCLIB (<code>https://lrclib.net</code>):</strong> ChillHub queries LRCLIB using track title, artist name, album title, and duration to display synchronized LRC or plain lyrics. Lyrics availability and accuracy depend entirely on community-contributed and third-party sources.</li>
+          <li><strong>English Wikipedia (<code>https://en.wikipedia.org</code>):</strong> ChillHub queries Wikipedia REST and MediaWiki search endpoints to display public artist biographies. Wikipedia content is provided under Creative Commons Attribution-ShareAlike (CC BY-SA) terms and governed by the Wikimedia Foundation Terms of Use.</li>
+        </ul>
+        <h3>5.4 OneSignal &amp; Firebase Cloud Messaging (FCM)</h3>
+        <ul>
+          <li>ChillHub integrates the OneSignal Android SDK and Google Firebase Cloud Messaging to deliver push notifications and announcements when enabled. Delivery of push notifications depends on Google Play Services and network availability on your device.</li>
+        </ul>
+        <h3>5.5 Third-Party Availability, Rate Limits &amp; Regional Restrictions</h3>
+        <p>
+          Because external music catalogs, stream servers, lyrics databases, and encyclopedia endpoints are operated by independent third parties outside the control of DNS Creations, we do not guarantee that any specific song, album, artist, lyric, or stream will remain available, playable, error-free, or accessible in your geographic region at any given time.
+        </p>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section class="policy-section" id="section-6">
+        <div class="section-header">
+          <span class="section-index">06</span>
+          <h2>Copyright and Intellectual Property</h2>
+        </div>
+        <h3>6.1 Third-Party Music, Artwork, Lyrics, and Biographies</h3>
+        <p>
+          <strong>No Ownership Claim over Third-Party Media:</strong> Saavej Choudhary, DNS Creations, and ChillHub <strong>do not claim ownership</strong> over any third-party songs, musical compositions, sound recordings, audio streams, synchronized or plain lyrics, album cover artwork, artist photographs, artist biographies, or third-party trademarks displayed or streamed through the application.
+        </p>
+        <p>
+          All songs, sound recordings, compositions, lyrics, album artwork, and brand names remain the exclusive property of their respective copyright holders, record labels, music publishers, performing artists, and content licensors.
+        </p>
+        <div class="callout">
+          <strong>No Grant of Music Licensing or Distribution Rights:</strong> Nothing in these Terms grants you any license or right to download, copy, reproduce, redistribute, publicly perform, broadcast, synchronize, sample, remix, monetize, or commercially exploit any third-party music, audio stream, lyric, or artwork accessed through ChillHub.
+        </div>
+        <h3>6.2 ChillHub Application, Branding, and Interface</h3>
+        <p>
+          The ChillHub application name, <strong>ChillHub: Music &amp; Vibes</strong> title, <strong>DNS Creations</strong> brand identity, custom headphone logo, Liquid Glass UI design, graphics, widget designs, and original Kotlin/Compose source code are owned by Saavej Choudhary / DNS Creations and are protected by applicable copyright, trademark, and intellectual property laws.
+        </p>
+        <h3>6.3 Open-Source Software &amp; Attribution</h3>
+        <p>
+          ChillHub incorporates open-source libraries including Android Jetpack Compose, Material Design 3, AndroidX Media3 ExoPlayer, AndroidX Room, Retrofit, OkHttp, Coil, Kotlinx Serialization, and the OneSignal Android SDK. Each open-source component remains subject to its respective open-source license (such as the Apache License, Version 2.0).
+        </p>
+        <h3>6.4 Copyright Complaints &amp; Takedown Requests</h3>
+        <p>
+          We respect the intellectual property rights of artists, record labels, and copyright owners. If you are a copyright owner or authorized agent and believe that any feature, reference, or link accessible within ChillHub infringes your copyright or trademark rights, please contact us at <a href="mailto:savejch7464@gmail.com">savejch7464@gmail.com</a> with sufficient detail to identify the work and the concern so we can promptly investigate and take appropriate action.
+        </p>
+      </section>
+
+      <!-- SECTION 7 -->
+      <section class="policy-section" id="section-7">
+        <div class="section-header">
+          <span class="section-index">07</span>
+          <h2>User Responsibilities and Acceptable Use</h2>
+        </div>
+        <p>
+          Subject to your compliance with these Terms, DNS Creations grants you a limited, personal, non-exclusive, non-transferable, revocable license to install and use ChillHub on an Android device that you own or control, strictly for personal, non-commercial entertainment.
+        </p>
+        <p>
+          When using ChillHub, you agree that you will <strong>NOT</strong>:
+        </p>
+        <ul>
+          <li><strong>Rip, Capture, or Redistribute Streams:</strong> Use stream-ripping tools, packet capture utilities, audio recording interceptors, or automated downloaders to permanently extract, copy, redistribute, or host copyrighted audio streams or video streams accessed through ChillHub.</li>
+          <li><strong>Circumvent Technical Controls:</strong> Bypass, disable, or interfere with technical restrictions in the app, including the requirement that embedded YouTube IFrame playback remain visible on screen.</li>
+          <li><strong>Abuse Third-Party APIs:</strong> Use ChillHub or extract its network endpoints to launch automated scraping, bulk downloading, denial-of-service floods, or unauthorized commercial traffic against JioSaavn, YouTube, LRCLIB, Wikipedia, or OneSignal servers.</li>
+          <li><strong>Reverse Engineer or Tamper with the App:</strong> Decompile, disassemble, modify, repackage, inject malicious code into, or distribute modified APKs/AABs (&ldquo;modded apps&rdquo;) of ChillHub, except to the extent such restriction is expressly prohibited by applicable law or open-source license terms.</li>
+          <li><strong>Commercial or Public Performance Use:</strong> Use ChillHub to broadcast music in commercial venues, businesses, public events, or monetization streams without obtaining the required public performance licenses from the relevant rights organizations.</li>
+          <li><strong>Unlawful Conduct:</strong> Use the application in any manner that violates applicable local, national, or international laws or infringes the rights of any third party.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 8 -->
+      <section class="policy-section" id="section-8">
+        <div class="section-header">
+          <span class="section-index">08</span>
+          <h2>Local Data, User Preferences, and No-Account Architecture</h2>
+        </div>
+        <p>
+          ChillHub is architected as a <strong>local-first, no-account</strong> music player:
+        </p>
+        <ul>
+          <li><strong>No Cloud User Account Required:</strong> You do not need to register an account, create a password, or sign in with Google, email, or phone number to use ChillHub.</li>
+          <li><strong>On-Device Room Database Storage:</strong> Your optional display name, favorite songs, custom playlists, playback queue, recently played tracks, recent search queries, listening affinity weights, theme selection, language selection, and audio quality preference are stored locally on your device inside the private AndroidX Room SQLite database (<code>chillhub_local.db</code>).</li>
+          <li><strong>Temporary Artwork Cache:</strong> Album and artist cover images are cached locally in app-private storage (up to 50 MB) to reduce mobile data usage and speed up UI rendering.</li>
+          <li><strong>Your Responsibility for Local Data:</strong> Because DNS Creations does not store your playlists, favorites, or listening history on developer-owned cloud servers, we cannot remotely recover your local library if you clear the app&rsquo;s storage in Android Settings, uninstall the application, lose your device, or perform a factory reset (unless your device&rsquo;s standard Android system backup restores app data).</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 9 -->
+      <section class="policy-section" id="section-9">
+        <div class="section-header">
+          <span class="section-index">09</span>
+          <h2>Advertisements (Future Monetization Policy)</h2>
+        </div>
+        <div class="callout">
+          <strong>Current Release Status (v4.0):</strong> ChillHub v4.0 is currently completely free and ad-free. It does not bundle any third-party advertising SDKs. The provisions in this section apply conditionally if and when advertisements are introduced in a future update of ChillHub.
+        </div>
+        <p>
+          To support ongoing development, maintenance, and new features, DNS Creations reserves the right to introduce advertising in future versions of ChillHub:
+        </p>
+        <ul>
+          <li><strong>Supported Ad Formats:</strong> Future versions of ChillHub may display banner advertisements, native in-feed advertisements, interstitial advertisements, or rewarded/sponsored placements within the application interface.</li>
+          <li><strong>Third-Party Ad Networks &amp; Attribution:</strong> Advertisements may be served by Google Play-certified third-party advertising networks (such as Google AdMob or similar compliant partners). Third-party advertisers are solely responsible for the accuracy, legality, and content of their advertisements and any external websites or offers linked from those advertisements.</li>
+          <li><strong>Google Play Ads Policy &amp; Privacy Compliance:</strong> Any future advertising integration will strictly comply with Google Play Developer Program Policies (including clear ad labeling, non-deceptive placement, and avoiding disruptive lock-screen or out-of-app ads). Prior to activating any advertising SDK in a future release, we will update our <a href="https://savej9s.github.io/chillhub-privecy-policy/">Privacy Policy</a> and Google Play Data Safety disclosures to inform users of any advertising identifiers or consent choices.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 10 -->
+      <section class="policy-section" id="section-10">
+        <div class="section-header">
+          <span class="section-index">10</span>
+          <h2>In-App Purchases (Future Monetization Policy)</h2>
+        </div>
+        <div class="callout">
+          <strong>Current Release Status (v4.0):</strong> ChillHub v4.0 does not currently require or offer any paid In-App Purchases. The provisions below govern any optional In-App Purchases that may be introduced in future versions.
+        </div>
+        <p>
+          In future updates, DNS Creations may offer optional one-time or consumable In-App Purchases (&ldquo;IAPs&rdquo;) within ChillHub, such as:
+        </p>
+        <ul>
+          <li><strong>Optional Paid Enhancements:</strong> One-time unlocks for ad-free application usage, advanced visual themes or customization packs, supporter badges, or additional client-side player tools.</li>
+          <li><strong>License Only, Not Property:</strong> Any In-App Purchase grants you a personal, non-transferable, non-sublicensable, revocable license to use the unlocked digital feature within ChillHub in accordance with these Terms. In-App Purchases have no monetary value outside the application and cannot be redeemed for cash or transferred to third parties.</li>
+          <li><strong>No Sale of Third-Party Copyrighted Music:</strong> In-App Purchases apply solely to ChillHub application software features, visual enhancements, or ad-removal privileges—never to the sale or licensing of third-party songs or recordings.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 11 -->
+      <section class="policy-section" id="section-11">
+        <div class="section-header">
+          <span class="section-index">11</span>
+          <h2>Premium Subscriptions (Future Monetization Policy)</h2>
+        </div>
+        <div class="callout">
+          <strong>Current Release Status (v4.0):</strong> ChillHub v4.0 does not currently offer or charge for any subscription tiers. The rules below apply conditionally if and when recurring subscription plans are introduced in a future update.
+        </div>
+        <p>
+          DNS Creations may introduce optional recurring Premium Subscription plans (for example, monthly or annual billing cycles) in future versions of ChillHub:
+        </p>
+        <ul>
+          <li><strong>Potential Subscription Benefits:</strong> A future Premium Subscription may include an ad-free interface experience, exclusive Liquid Glass theme packs, enhanced client-side audio/equalizer controls, or early access to new player features.</li>
+          <li><strong>Clear Upfront Presentation:</strong> Before you subscribe to any future plan, the exact subscription tier features, billing cycle duration (such as monthly or yearly), local currency price, applicable taxes, and any promotional or trial terms will be clearly displayed on the in-app purchase screen and within the official Google Play Billing checkout sheet.</li>
+          <li><strong>Modification of Subscription Tiers:</strong> We reserve the right to introduce new subscription tiers or modify the features included in future subscription plans, provided that any material change affecting existing subscribers is communicated in advance in accordance with Google Play policies and applicable law.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 12 -->
+      <section class="policy-section" id="section-12">
+        <div class="section-header">
+          <span class="section-index">12</span>
+          <h2>Payments, Billing, Renewal, Cancellation, and Refunds</h2>
+        </div>
+        <p>
+          Whenever optional In-App Purchases or Premium Subscriptions are offered in future releases of ChillHub distributed via the Google Play Store, all financial transactions are processed exclusively through <strong>Google Play Billing</strong> and are governed by the following transparent rules:
+        </p>
+        <h3>12.1 Payment Processing &amp; Pricing Transparency</h3>
+        <ul>
+          <li>All charges are billed in your local currency as displayed on the Google Play checkout prompt at the time of purchase, using the payment method linked to your Google Play account.</li>
+          <li>DNS Creations never collects, processes, or stores your credit card number, debit card details, UPI credentials, or banking information.</li>
+        </ul>
+        <h3>12.2 Automatic Renewal for Subscriptions</h3>
+        <ul>
+          <li>If you purchase a recurring subscription in a future version of ChillHub, your subscription will <strong>automatically renew</strong> at the end of each billing cycle (e.g., monthly or annually) at the then-current subscription price unless you cancel the subscription through Google Play at least 24 hours before the end of the current billing period.</li>
+          <li>If a promotional or free trial period is expressly offered in the future, the trial duration and the date on which billing begins will be clearly stated before you confirm enrollment.</li>
+        </ul>
+        <h3>12.3 How to Manage or Cancel a Subscription</h3>
+        <ul>
+          <li>You can view, manage, or cancel any Google Play subscription at any time directly through the Google Play Store app on your Android device (<em>Google Play Store &rarr; Profile Icon &rarr; Payments &amp; subscriptions &rarr; Subscriptions</em>) or online at <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">play.google.com/store/account/subscriptions</a>.</li>
+          <li>Uninstalling the ChillHub app from your device does <strong>not</strong> automatically cancel an active Google Play subscription; you must cancel it through your Google Play Subscriptions settings.</li>
+          <li>When you cancel a subscription, you will continue to have access to the subscribed benefits through the remainder of your already-paid billing period, after which your subscription will not renew.</li>
+        </ul>
+        <h3>12.4 Payment Failures &amp; Price Changes</h3>
+        <ul>
+          <li>If a recurring renewal payment fails or is declined by your payment provider, Google Play may provide a grace period or place the subscription on account hold. If payment is not resolved, premium access will expire and the app will revert to standard free functionality.</li>
+          <li>If we change the price of a recurring subscription in the future, Google Play will notify you in advance and require your consent where required by Google Play Billing policies before a higher price takes effect.</li>
+        </ul>
+        <h3>12.5 Refund Policy</h3>
+        <ul>
+          <li>All refund requests for purchases made through Google Play Billing are subject to <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">Google Play&rsquo;s official Refund Policies</a> and mandatory consumer protection laws applicable in your jurisdiction.</li>
+          <li>You may request a refund directly through Google Play&rsquo;s order history or contact us at <a href="mailto:savejch7464@gmail.com">savejch7464@gmail.com</a> with your Google Play Order ID (e.g., <code>GPA.XXXX-XXXX-XXXX-XXXXX</code>) for assistance within the limits of Google Play Developer tools and applicable law.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 13 -->
+      <section class="policy-section" id="section-13">
+        <div class="section-header">
+          <span class="section-index">13</span>
+          <h2>Service Availability, Third-Party Dependencies, and Disclaimers</h2>
+        </div>
+        <p>
+          To the maximum extent permitted by applicable law, ChillHub and all features, widgets, lyrics, biographies, and third-party media integrations accessible through it are provided on an <strong>&ldquo;AS IS&rdquo;</strong> and <strong>&ldquo;AS AVAILABLE&rdquo;</strong> basis, without warranties of any kind, whether express, implied, or statutory.
+        </p>
+        <ul>
+          <li><strong>No Guarantee of Continuous Third-Party Availability:</strong> Because ChillHub relies on external third-party APIs (including JioSaavn-compatible servers, YouTube Data API v3 / IFrame Player, LRCLIB, Wikipedia, and OneSignal/FCM), DNS Creations does not warrant that any music catalog, audio stream, synchronized lyric, artist biography, or notification service will be uninterrupted, timely, error-free, or permanently available.</li>
+          <li><strong>Network &amp; Device Dependencies:</strong> Streaming audio quality, buffering speed, voice search recognition, and widget updates depend on your mobile or Wi-Fi internet connection, your Android OS power/battery optimization settings, and device hardware capabilities.</li>
+          <li><strong>Consumer Statutory Rights Preserved:</strong> Some jurisdictions do not allow the exclusion of certain implied statutory warranties for consumers. Nothing in this Section affects any non-waivable statutory rights you may have under applicable consumer protection laws.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 14 -->
+      <section class="policy-section" id="section-14">
+        <div class="section-header">
+          <span class="section-index">14</span>
+          <h2>Limitation of Liability</h2>
+        </div>
+        <p>
+          To the fullest extent permitted by applicable law, in no event shall <strong>Saavej Choudhary</strong>, <strong>DNS Creations</strong>, or their contributors be liable for any indirect, incidental, special, consequential, punitive, or exemplary damages—including loss of data (such as locally stored playlists, favorites, or history), loss of profits, mobile data carrier charges, device battery drain, or service interruptions caused by third-party API changes or outages—arising out of or relating to your use of or inability to use ChillHub.
+        </p>
+        <p>
+          To the extent liability cannot be lawfully excluded under applicable law:
+        </p>
+        <ul>
+          <li>For any free version or feature of ChillHub, our total aggregate liability to you for all claims arising out of or relating to the application shall not exceed zero rupees (INR 0) or the minimum nominal amount required by mandatory law.</li>
+          <li>If you have purchased a paid In-App Purchase or Subscription in a future version of ChillHub, our total aggregate liability to you for claims relating to that paid service shall not exceed the total amount you actually paid to DNS Creations via Google Play for the relevant purchase during the twelve (12) months immediately preceding the event giving rise to the claim.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 15 -->
+      <section class="policy-section" id="section-15">
+        <div class="section-header">
+          <span class="section-index">15</span>
+          <h2>Updates, Modifications, and Changes to Terms</h2>
+        </div>
+        <ul>
+          <li><strong>Application Updates:</strong> We may release periodic updates, bug fixes, security patches, widget refinements, or feature upgrades for ChillHub via the Google Play Store. Certain updates may be required for continued compatibility with Android OS releases or external APIs.</li>
+          <li><strong>Changes to These Terms:</strong> We may revise these Terms &amp; Conditions when we introduce new features, modify third-party integrations, launch monetization features (such as ads, in-app purchases, or subscriptions), or adapt to legal requirements.</li>
+          <li><strong>Effective Date &amp; Notice:</strong> Whenever we update these Terms, we will publish the revised document at this URL and update the <strong>Effective Date</strong> at the top of the page. Your continued use of ChillHub after updated Terms become effective constitutes your acceptance of the revised Terms.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 16 -->
+      <section class="policy-section" id="section-16">
+        <div class="section-header">
+          <span class="section-index">16</span>
+          <h2>Suspension, Termination, and Discontinuation</h2>
+        </div>
+        <ul>
+          <li><strong>Your Right to Stop Using ChillHub:</strong> You may stop using ChillHub and uninstall the application from your Android device at any time. Uninstalling the app removes its local Room database (<code>chillhub_local.db</code>) and cached artwork from your device.</li>
+          <li><strong>Our Right to Modify or Discontinue:</strong> DNS Creations reserves the right to modify, suspend, restrict, or permanently discontinue the ChillHub application or any third-party integration, feature, or endpoint at any time, with or without notice, particularly if a third-party API becomes unavailable or if required for legal, security, or platform compliance reasons.</li>
+          <li><strong>Survival of Provisions:</strong> Sections 6 (Copyright and Intellectual Property), 12 (Payments, Billing, Renewal, Cancellation, and Refunds, if applicable), 13 (Disclaimers), 14 (Limitation of Liability), and 18 (Applicable Law and Dispute Resolution) shall survive any termination or discontinuation of your use of ChillHub.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 17 -->
+      <section class="policy-section" id="section-17">
+        <div class="section-header">
+          <span class="section-index">17</span>
+          <h2>Privacy Policy Reference</h2>
+        </div>
+        <p>
+          Your privacy and transparency regarding how ChillHub handles local device storage, Android permissions, and external network requests are very important to us. Our data practices are explained in full detail in our dedicated <strong>Privacy Policy</strong>.
+        </p>
+        <div class="callout">
+          <strong>Read the Official ChillHub Privacy Policy:</strong><br>
+          <a href="https://savej9s.github.io/chillhub-privecy-policy/">https://savej9s.github.io/chillhub-privecy-policy/</a>
+        </div>
+        <p>
+          By agreeing to these Terms &amp; Conditions, you also acknowledge that you have reviewed our Privacy Policy, which forms an integral part of the legal framework governing your use of ChillHub.
+        </p>
+      </section>
+
+      <!-- SECTION 18 -->
+      <section class="policy-section" id="section-18">
+        <div class="section-header">
+          <span class="section-index">18</span>
+          <h2>Applicable Law, Consumer Rights, and Dispute Resolution</h2>
+        </div>
+        <ul>
+          <li><strong>Governing Law:</strong> These Terms &amp; Conditions and any dispute or claim arising out of or in connection with ChillHub shall be governed by and construed in accordance with the laws of <strong>India</strong> (including the Information Technology Act, 2000 and the Consumer Protection Act, 2019, where applicable), without regard to conflict-of-law principles.</li>
+          <li><strong>Preservation of Mandatory Local Consumer Protections:</strong> If you reside outside India, nothing in these Terms deprives you of mandatory consumer protection rights granted to you by the non-waivable laws of your country of residence.</li>
+          <li><strong>Informal Good-Faith Resolution First:</strong> Before initiating any formal legal or regulatory proceeding, you agree to contact us at <a href="mailto:savejch7464@gmail.com">savejch7464@gmail.com</a> with a clear description of your concern so that we have an opportunity to resolve the matter amicably and promptly in good faith.</li>
+          <li><strong>Severability &amp; Entire Agreement:</strong> If any provision of these Terms is held by a court of competent jurisdiction to be invalid or unenforceable, that provision shall be enforced to the maximum extent permissible and the remaining provisions of these Terms shall remain in full force and effect. Together with the Privacy Policy, these Terms constitute the entire agreement between you and DNS Creations regarding ChillHub.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 19 -->
+      <section class="policy-section" id="section-19">
+        <div class="section-header">
+          <span class="section-index">19</span>
+          <h2>Contact Information</h2>
+        </div>
+        <p>
+          If you have any questions, feedback, copyright inquiries, or support requests regarding these Terms &amp; Conditions or the ChillHub Android application, please contact the developer directly:
+        </p>
+        <div class="contact-box">
+          <div class="contact-item">
+            <span>Application &amp; Google Play Title</span>
+            <strong>ChillHub (ChillHub: Music &amp; Vibes)</strong>
+          </div>
+          <div class="contact-item">
+            <span>Android Package Name</span>
+            <strong><code>com.chillhub.musicplayer</code></strong>
+          </div>
+          <div class="contact-item">
+            <span>Developer</span>
+            <strong>Saavej Choudhary</strong>
+          </div>
+          <div class="contact-item">
+            <span>Production / Brand</span>
+            <strong>DNS Creations</strong>
+          </div>
+          <div class="contact-item">
+            <span>Contact Email</span>
+            <a href="mailto:savejch7464@gmail.com">savejch7464@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span>Official Privacy Policy</span>
+            <a href="https://savej9s.github.io/chillhub-privecy-policy/">savej9s.github.io/chillhub-privecy-policy/</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Saavej Choudhary &bull; DNS Creations. Terms &amp; Conditions for ChillHub: Music &amp; Vibes (<code>com.chillhub.musicplayer</code>).</p>
+      <div class="footer-links">
+        <a href="https://savej9s.github.io/chillhub-privecy-policy/">Privacy Policy</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="https://savej9s.github.io/chillhub-privecy-policy/terms.html">Terms &amp; Conditions</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="mailto:savejch7464@gmail.com">Contact Support</a>
+      </div>
+    </footer>
+  </div>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top" title="Back to top">
+    &uarr; Top
+  </button>
+
+  <script>
+    (function () {
+      var scrollBtn = document.getElementById("scrollTopBtn");
+      var tocPanel = document.getElementById("tocPanel");
+      var tocToggle = document.getElementById("tocToggle");
+      var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc-list a"));
+      var sections = Array.prototype.slice.call(document.querySelectorAll(".policy-section"));
+
+      // Progressive enhancement: collapsible TOC on narrow mobile viewports
+      function syncTocMode() {
+        if (!tocPanel || !tocToggle) return;
+        if (window.innerWidth <= 720) {
+          tocPanel.classList.add("collapsible");
+          if (!tocPanel.dataset.initialized) {
+            tocPanel.classList.remove("open");
+            tocToggle.setAttribute("aria-expanded", "false");
+            tocToggle.textContent = "Show Sections";
+            tocPanel.dataset.initialized = "true";
+          }
+        } else {
+          tocPanel.classList.remove("collapsible");
+          tocPanel.classList.add("open");
+          tocToggle.setAttribute("aria-expanded", "true");
+          tocToggle.textContent = "Hide Sections";
+        }
+      }
+
+      if (tocToggle && tocPanel) {
+        tocToggle.addEventListener("click", function () {
+          var isOpen = tocPanel.classList.toggle("open");
+          tocToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          tocToggle.textContent = isOpen ? "Hide Sections" : "Show Sections";
+        });
+      }
+
+      window.addEventListener("resize", syncTocMode);
+      syncTocMode();
+
+      // Scroll-to-top button visibility & active TOC section highlighting
+      function updateOnScroll() {
+        var y = window.scrollY || window.pageYOffset || 0;
+        if (scrollBtn) {
+          if (y > 320) {
+            scrollBtn.classList.add("visible");
+          } else {
+            scrollBtn.classList.remove("visible");
+          }
+        }
+
+        if (sections.length && tocLinks.length) {
+          var currentId = sections[0].id;
+          for (var i = 0; i < sections.length; i++) {
+            var rect = sections[i].getBoundingClientRect();
+            if (rect.top <= 140) {
+              currentId = sections[i].id;
+            }
+          }
+          for (var j = 0; j < tocLinks.length; j++) {
+            var link = tocLinks[j];
+            if (link.getAttribute("href") === "#" + currentId) {
+              link.classList.add("active");
+            } else {
+              link.classList.remove("active");
+            }
+          }
+        }
+      }
+
+      if (scrollBtn) {
+        scrollBtn.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      // Close mobile TOC when a jump link is clicked
+      tocLinks.forEach(function (link) {
+        link.addEventListener("click", function () {
+          if (window.innerWidth <= 720 && tocPanel && tocToggle) {
+            tocPanel.classList.remove("open");
+            tocToggle.setAttribute("aria-expanded", "false");
+            tocToggle.textContent = "Show Sections";
+          }
+        });
+      });
+
+      window.addEventListener("scroll", updateOnScroll, { passive: true });
+      updateOnScroll();
+    })();
+  </script>
+</body>
+</html>
